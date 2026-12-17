@@ -1,0 +1,1 @@
+import{i as e}from"./map.CjEGmYKv.js";import"./leaflet-src.B1bK0RH3.js";import"./config.BHt6GXkT.js";const t=document.getElementById("mapIsland");if(t){const n=t.dataset.lang==="en"?"en":"zh",a=JSON.parse(t.dataset.map||"{}");e(t,{buildings:a.buildings||[],relics:a.relics||[],nature:a.nature||[],craft:a.craft||[],lang:n})}
